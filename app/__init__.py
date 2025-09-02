@@ -1,0 +1,1 @@
+"""The app package exposes the FastAPI application and its dependencies."""
